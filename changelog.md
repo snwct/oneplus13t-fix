@@ -1,3 +1,7 @@
+## CPH2723_17.0.2.300 (2026-12-19)
+
+* Update ODM blobs from COS: PKX110_17.0.2.300
+
 ## CPH2723_17.0.1.201 (2026-11-25)
 
 * Update ODM blobs from COS: PKX110_17.0.1.201
