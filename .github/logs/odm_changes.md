@@ -1,3 +1,44 @@
+## Update: CPH2723_17.0.2.300
+- **Date:** 2026-12-19 09:54:56 UTC
+- **Source COS:** PKX110_17.0.2.300
+- **Changes:**
+```diff
+! [UPDATED]   nvbk/oplusstanvbk.img (md5: d442ca0171c063a4663ad0804960fc23)
+! [UPDATED]   optional/thermal/sys_high_temp_protect_OPPO_24821.xml
+! [UPDATED]   optional/thermal/sys_thermal_control_config.xml
+! [UPDATED]   optional/thermal/horae_target.conf
+! [UPDATED]   optional/wifi/wifisar.cfg
+! [UPDATED]   optional/wifi/peach/bdwlan.elf
+! [UPDATED]   etc/camera/config/oplus_camera_algo_switch_config
+! [UPDATED]   etc/camera/config/oplus_camera_aps_config
+! [UPDATED]   etc/camera/config/oplus_camera_config
+! [UPDATED]   etc/camera/config/oplus_camera_preview_decision_config.json
+! [UPDATED]   etc/camera/config/oplus_preview_decision_params.json
+! [UPDATED]   lib64/camera/com.qti.sensormodule.paganiFront.bin
+! [UPDATED]   lib64/camera/com.qti.sensormodule.paganiMain.bin
+! [UPDATED]   lib64/camera/com.qti.sensormodule.paganiTele.bin
+! [UPDATED]   lib64/camera/com.qti.sensormodule.paganiWide.bin
+! [UPDATED]   lib64/camera/components/com.oplus.node.evaof.so
+! [UPDATED]   lib64/camera/components/com.oplus.node.sstabdefer.so
+! [UPDATED]   lib64/camera/components/com.oplus.node.sstabphoto.so
+! [UPDATED]   lib64/camera/components/com.oplus.node.sstabrealt.so
+! [UPDATED]   lib64/camera/components/com.oplus.stats.aec.so
+! [UPDATED]   lib64/camera/components/com.oplus.stats.af.so
+! [UPDATED]   lib64/camera/components/com.oplus.stats.awb.so
+! [UPDATED]   lib64/camera/components/com.oplus.stats.pdlib.so
+! [UPDATED]   lib64/camera/libaecCustomParam_Cam0.bin
+! [UPDATED]   lib64/camera/libaecCustomParam_Cam1.bin
+! [UPDATED]   lib64/camera/libaecCustomParam_Cam2.bin
+! [UPDATED]   lib64/camera/libaecCustomParam_Cam3.bin
+! [UPDATED]   lib64/camera/libafCustomParam_Cam0.bin
+! [UPDATED]   lib64/camera/libafCustomParam_Cam1.bin
+! [UPDATED]   lib64/camera/libafCustomParam_Cam2.bin
+! [UPDATED]   lib64/camera/libafCustomParam_Cam3.bin
+! [UPDATED]   lib64/camera/libpdCustomParam_Cam0.bin
+! [UPDATED]   lib64/camera/revision.txt
+! [UPDATED]   lib64/hw/camera.oemlayer.so
+```
+
 ## Update: CPH2723_17.0.1.201
 - **Date:** 2026-11-25 05:00:18 UTC
 - **Source COS:** PKX110_17.0.1.201
